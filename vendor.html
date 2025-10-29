@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VYANA — Vendor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="left">
+        <button id="menuBtn2" class="hamburger">☰</button>
+        <div class="brand"><img src="assets/logo.png" alt="VYANA" class="logo" /><span class="brand-text">Vyana</span></div>
+      </div>
+      <div class="right">
+        <a href="index.html" class="icon-btn">Home</a>
+        <a href="login.html" class="icon-btn">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <aside id="sidebar2" class="sidebar">
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="vendor.html">💼 Vendor Dashboard</a>
+      <a href="#products">📦 Products</a>
+    </nav>
+  </aside>
+
+  <main class="container main">
+    <h2>Vendor Dashboard</h2>
+    <p>For quick testing run in console: <code>localStorage.setItem('vyana_uid','test-vendor-1')</code></p>
+
+    <div class="vendor-grid">
+      <div class="panel">
+        <h3>Add Product</h3>
+        <form id="prodForm">
+          <label>Title</label><input id="p_title" required />
+          <label>Price</label><input id="p_price" type="number" required />
+          <label>Image URL</label><input id="p_image" placeholder="https://..." />
+          <label>Description</label><textarea id="p_desc"></textarea>
+          <button class="cta" type="submit">Add Product</button>
+        </form>
+      </div>
+      <div class="panel">
+        <h3>My Products</h3>
+        <div id="vendorList"><p class="muted">No products yet.</p></div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="vendor-script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
